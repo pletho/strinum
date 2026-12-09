@@ -54,3 +54,7 @@ STRINUM은 사상이나 방법론의 선언에 그치지 않고 실제 작동하
 사용자 정의(2026-12-09): Sochestra는 STRINUM Orchestration을 의미한다. AI Orchestration이 중요한 요소인 것처럼 AX의 핵심 요소이며 순차적 실행, 분산적 실행, 병렬 실행, 역할 분담, 통합, 결합, 검증, 실행의 체계적 의미를 포함한다.
 8대 요소: Sequential Execution(순차 실행), Distributed Execution(분산 실행), Parallel Execution(병렬 실행), Role Allocation(역할 분담), Integration(통합), Composition(결합), Verification(검증), Execution(실행).
 운영 해석: Sochestra는 개별 AI 호출이나 RPA에 한정하지 않는 STRINUM의 횡단적 오케스트레이션 개념이다. TEAM PLETHO는 역할과 협업 조직, AOS는 AI 통합 실행 환경, 분석·설계/개발/FSD/RPA는 방법론 및 실행 수단, FrameSet은 개발 실현물, FlowStack은 제품 실현물, PraiseBand는 미구현 추상적 실현물이라는 기존 구분을 유지한다. 순차·분산·병렬 실행은 의존성, 자원 및 검증 조건을 바탕으로 선택하고, 결과를 통합하여 실제 작동과 가치 창출로 이어지도록 한다. 이 관계는 사용자 정의를 구체화한 개념적 분류이며 실제 병렬·분산 실행이나 제품 간 기술 의존성의 구현 완료를 의미하지 않는다.
+
+## STRINUM FSD ↔ RPA 상호 발전 원칙
+사용자 정의: RPA는 앞선 단계보다 다음 단계에서 발전 가능한 부분을 수시로 버전업하며, 단순 Codex 강화에 머무르지 않고 STRINUM FSD를 통해 자체 기능과 안정성이 더욱 견고해지고 보완되는 기능을 내포해야 한다.
+실행 해석: RPA가 실행·상태·장애 증빙을 수집하고, FSD가 결함 분석·Candidate·독립 회귀 검증·승격 판단을 담당한다. 검증된 버전만 RPA 실행 환경에 반영하고 이전 버전과 상태 DB 호환성 및 롤백을 보존한다. 실행 중인 Worker의 자기 코드 직접 변경이나 무검증 최신 버전 실행은 금지한다. Codex는 선택적 구현 자원이며 개선 여부의 독립 검증 주체가 아니다. 이 원칙은 향후 구현 목표이며 자동 버전 승격 기능의 완료를 의미하지 않는다.
